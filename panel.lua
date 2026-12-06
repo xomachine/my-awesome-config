@@ -14,7 +14,7 @@ local external_plugin_names = {
   "prompt",
   "tasklist",
 --  "kbd_switch",
-  "audio",
+--  "audio",
   "layoutbox",
   "taglist",
 --  "virtualtags",

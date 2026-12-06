@@ -94,8 +94,8 @@ end
 -- User defined customizations {{{
 -- Each customization should return all the global keybinds it modifies
 local customs = {
-  "wallpaper",
-  "autostart",
+  --"wallpaper",
+  --"autostart",
   "standart_bindings",
   "keybinds",
   "rules",
